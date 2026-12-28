@@ -106,7 +106,7 @@ export default function App() {
       <aside className="sidebar">
         <a className="brand" href="#" onClick={e => { e.preventDefault(); setActiveTab('create') }}>
           <span className="brand-mark"><BrainCircuit size={23}/></span>
-          <span>mockmate<span className="brand-ai">.ai</span><small>YOUR AI INTERVIEW COACH</small></span>
+          <span>viijayscript-mockmate<span className="brand-ai">.ai</span><small>YOUR AI INTERVIEW COACH</small></span>
         </a>
         <div className="sidebar-label">WORKSPACE</div>
         <nav>{nav}</nav>
