@@ -28,5 +28,5 @@ export default defineConfig({
       }
     })
   ],
-  base: process.env.GITHUB_PAGES === 'true' ? '/mockmate-ai/' : '/'
+  base: process.env.GITHUB_PAGES === 'true' ? '/interviewprep-ai/' : '/'
 })

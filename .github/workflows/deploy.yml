@@ -1,4 +1,4 @@
-name: Deploy MockMate AI to GitHub Pages
+name: Deploy ViijayScript InterviewPrep AI to GitHub Pages
 
 on:
   push:
