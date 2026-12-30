@@ -9,8 +9,8 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.svg'],
       manifest: {
-        name: 'MockMate AI',
-        short_name: 'MockMate',
+        name: 'ViijayScript InterviewPrep AI',
+        short_name: 'InterviewPrep',
         description: 'Personalised AI mock interview practice',
         theme_color: '#111827',
         background_color: '#0b1020',

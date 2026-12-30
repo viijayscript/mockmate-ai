@@ -1,4 +1,4 @@
-# viijayscript-mockmate.ai — Mobile-first interview practice PWA
+# ViijayScript InterviewPrep AI — Mobile-first interview practice PWA
 
 A lightweight React + Vite PWA that turns a job description into a structured mock-interview prompt and opens ChatGPT/Copilot for the interview.
 
